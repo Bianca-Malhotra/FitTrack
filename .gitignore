@@ -1,0 +1,26 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+secrets/
+*.pem
+*.key
+*.p12
+*.jks
+
+# Generated dependencies and build output
+**/node_modules/
+**/dist/
+**/target/
+**/build/
+*.tsbuildinfo
+
+# Logs and local tooling
+*.log
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
